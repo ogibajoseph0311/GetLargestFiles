@@ -4,7 +4,7 @@ This project is a simple python script that reads a specified directory on your 
 ## Installation
 Installation uses a simple curl script as follows:
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ogibajoseph0311/GetLargestFiles/master/latest/download/glf | bash
+curl -fsSL https://raw.githubusercontent.com/ogibajoseph0311/GetLargestFiles/master/install.sh | bash
 ```
 The install script can be found in root, see [install.sh](install.sh) . There are different builds depending on your OS and Architecture that can be found there as well. There is no support for windows at this time, please leave issues if you would like to see that functionality added.
 
