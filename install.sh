@@ -19,7 +19,7 @@ case "$ARCH" in
 esac
 
 ASSET_NAME="${BINARY_NAME}-${OS}-${ARCH}"
-DOWNLOAD_URL="https://github.com/ogibajoseph0311/GetLargestFiles/releases/latest/download/${ASSET_NAME}"
+DOWNLOAD_URL="https://github.com/$REPO/releases/latest/download/${ASSET_NAME}"
 
 echo "Downloading ${ASSET_NAME}..."
 curl -fsSL "$DOWNLOAD_URL" -o "/tmp/$BINARY_NAME"
