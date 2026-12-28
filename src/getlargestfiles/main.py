@@ -31,3 +31,6 @@ def glf(path: Path):
         if i >= 10:
             break
         click.echo(f'{file}: {size} MB')
+
+if __name__ == '__main__':
+    glf()
