@@ -17,5 +17,5 @@ If you would like to go ahead and add functionality yourself, feel free to make 
 If you would like myself to add functionality, please create an issue with the title 'FEATURE REQUEST', and I will address those as quickly as I can manage.
 
 ## License
-[![License: MIT](https://shields.io)](https://opensource.org)
+[![GitHub License](https://img.shields.io/github/license/ogibajoseph0311/GetLargestFiles)](https://opensource.org/licenses/MIT) \n
 This project is open source and free for use, distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.
