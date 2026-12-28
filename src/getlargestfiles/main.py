@@ -5,11 +5,29 @@
 
 from pathlib import Path
 
-for item in Path(".").iterdir():
-    print(item.name)
+import click
 
-def main() -> None:
-    print('Hello from main.py!')
 
-if __name__ == '__main__':
-    main()
+@click.command()
+@click.argument('path', default='.',
+                 type=click.Path(exists=True, file_okay=False, dir_okay=True, 
+                                 path_type=Path))
+
+def glf(path: Path):
+    #list file sizes in MB for Path
+    click.echo(f'Inspecting {path}')
+
+    files = {}
+
+    #format and add to dict
+    for file in path.iterdir():
+        if file.is_file():
+            size_mb = file.stat().st_size / (1024 * 1024)
+            files[f'{file.name}'] = [f'{size_mb:.2f}']
+
+    sorted_files = dict(sorted(files.items(), key=lambda item: item[1], reverse=True))
+
+    for i, (file, size) in enumerate(sorted_files.items()):
+        if i >= 10:
+            break
+        click.echo(f'{file}: {size} MB')

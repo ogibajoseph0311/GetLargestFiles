@@ -1,18 +1,24 @@
 [project]
 name = "getlargestfiles"
 version = "0.1.0"
-description = "Add your description here"
+description = "CLI script to return 10 largest files from a given directory"
 readme = "README.md"
 authors = [
     { name = "Joseph Ogiba", email = "169723292+ogibajoseph0311@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "click>=8.5.1",
+]
 
 [project.scripts]
-getlargestfiles = "getlargestfiles:main"
-main = 'getlargestfiles.main:main'
+glf = 'getlargestfiles.main:glf'
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.8",
+]
