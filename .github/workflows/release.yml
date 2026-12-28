@@ -32,7 +32,7 @@ jobs:
         run: uv sync --dev
 
       - name: Build binary with PyInstaller
-        run: uv run pyinstaller --onefile --name glf-${{ matrix.target }} src/GetLargestFiles/main.py
+        run: uv run pyinstaller --onefile --name glf-${{ matrix.target }} src/getlargestfiles/main.py
 
       - name: Upload binary to GitHub Release
         uses: softprops/action-gh-release@v2
